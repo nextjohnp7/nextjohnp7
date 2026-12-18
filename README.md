@@ -5,5 +5,5 @@ About Me
 • 🔭 Contributing to open-source ecosystems, including Apache Superset
 • 🛠️ Exploring AI infrastructure, GPU containers, and modern web tech
 • ⚡ Driven by continuous learning, bug hunting, and meaningful code
-• 🌍 Just an ordinary person dedicated to easing even a fraction of humanity’s burdens—in this single, final lifetime, do something that leaves an everlasting mark.
+"Just an ordinary person dedicated to easing even a fraction of humanity’s burdens—in this single, final lifetime, do something that leaves an everlasting mark."
 
